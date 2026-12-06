@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "staged-size-guard"
+version = "0.1.0"
+description = "Check the actual Git staging area against file and total byte budgets"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Soumil Makhija"}]
+dependencies = []
+
+[project.scripts]
+staged-size-guard = "staged_size_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
